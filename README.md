@@ -72,35 +72,3 @@ _The tech stack I’d flexing here if I actually knew what I was doing_
 ![WandB](https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=for-the-badge&logo=WeightsAndBiases&logoColor=white)
 
 
-# 📊 GitHub Stats:
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Megh-Zyke&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
-    </td>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Megh-Zyke&theme=dark&hide_border=false" alt="GitHub Streak Stats" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan = 2>
-      <div align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Megh-Zyke&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages"  />
-      </div>
-    </td>
-  </tr>
-</table>
-
-# 🙋‍♂️ My Life Right Now
-
-![image](https://github.com/user-attachments/assets/1bdd21b7-f388-4008-b899-e56ef6127d63)
-
-
-
-# ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
----
-[![](https://visitcount.itsvg.in/api?id=Megh-Zyke&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
