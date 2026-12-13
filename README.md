@@ -10,11 +10,7 @@ class Meghanand:
         self.tools = ["React.js", "Node.js", "Flask", "Neo4j", "LangChain", "PyTorch"]
 
     def introduction(self):
-        return """This is **Meghanand Gejjela**, an undergraduate from SRM Institute of Science and Technology
-        majoring in Artificial Intelligence. As evident from my major, I specialize in building machine
-        learning models and webpages. I am fascinated by the realm of Generative AI, particularly in
-        the field of Large Language Models."""
-
+        return """This is **Meghs** currently doing my Masters in Computer Science and Engineering at The University of Michigan. I specialize in breaking and building language models and have fun getting them all fuzzy and confused."""
     def life_quotes(self):
         return "💡 Turning caffeine into code and creativity into solutions."
 ```
