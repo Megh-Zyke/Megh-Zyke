@@ -1,0 +1,45 @@
+name: megh-lm training step
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# One run at a time. Each run handles every open megh-lm issue, so skipped runs lose nothing.
+concurrency:
+  group: megh-lm
+  cancel-in-progress: false
+
+jobs:
+  train:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'megh-lm:')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Forward pass
+        run: |
+          gh issue list --state open --limit 100 --json number,title,author > "$RUNNER_TEMP/issues.json"
+          python3 megh_lm/megh_lm.py apply "$RUNNER_TEMP/issues.json" "$RUNNER_TEMP/results.json"
+
+      - name: Backward pass
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md megh_lm/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "megh-lm: training step"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Reply to annotators
+        run: python3 megh_lm/megh_lm.py close "$RUNNER_TEMP/results.json"
