@@ -1,8 +1,16 @@
 {
-  "context": [],
-  "rewards": {},
+  "context": [
+    "meghs"
+  ],
+  "rewards": {
+    "<bos>": {
+      "meghs": 1
+    }
+  },
   "outputs": [],
-  "annotators": {},
+  "annotators": {
+    "Megh-Zyke": 1
+  },
   "jailbreakers": [],
-  "steps": 0
+  "steps": 1
 }
