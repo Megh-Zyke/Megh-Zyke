@@ -1,16 +1,20 @@
 {
   "context": [
-    "meghs"
+    "meghs",
+    "got"
   ],
   "rewards": {
     "<bos>": {
       "meghs": 1
+    },
+    "meghs": {
+      "got": 1
     }
   },
   "outputs": [],
   "annotators": {
-    "Megh-Zyke": 1
+    "Megh-Zyke": 2
   },
   "jailbreakers": [],
-  "steps": 1
+  "steps": 2
 }

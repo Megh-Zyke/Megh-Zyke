@@ -35,20 +35,20 @@
 <!-- MEGH-LM:START -->
 
 ```text
-megh-lm> meghs █
+megh-lm> meghs got █
 ```
 
 | next token | probability | |
 |:--|:--|:--|
-| `got` | `████░░░░░░░░░░░░░░░░` 21% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20got&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
-| `breaks` | `████░░░░░░░░░░░░░░░░` 21% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20breaks&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
-| `hallucinates` | `████░░░░░░░░░░░░░░░░` 21% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20hallucinates&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
-| `overfits` | `████░░░░░░░░░░░░░░░░` 21% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20overfits&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
-| `the` | `█░░░░░░░░░░░░░░░░░░░` 2% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20the&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
+| `fuzzy` | `█████████░░░░░░░░░░░` 44% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20fuzzy&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
+| `coffee` | `████░░░░░░░░░░░░░░░░` 22% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20coffee&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
+| `confused` | `████░░░░░░░░░░░░░░░░` 22% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20confused&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
+| `the` | `█░░░░░░░░░░░░░░░░░░░` 1% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20the&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
+| `is` | `█░░░░░░░░░░░░░░░░░░░` 1% | [**sample it**](https://github.com/Megh-Zyke/Megh-Zyke/issues/new?title=megh-lm%3A%20is&body=Just%20press%20Create.%20A%20robot%20will%20read%20this%20and%20learn%20from%20your%20choices.) |
 
-<sub>training steps: <b>1</b> · loss: <b>yes</b> · compute budget: <b>one free GitHub runner</b></sub>
+<sub>training steps: <b>2</b> · loss: <b>yes</b> · compute budget: <b>one free GitHub runner</b></sub>
 
-**Top unpaid annotators:** [@Megh-Zyke](https://github.com/Megh-Zyke) (1)
+**Top unpaid annotators:** [@Megh-Zyke](https://github.com/Megh-Zyke) (2)
 
 <!-- MEGH-LM:END -->
 
